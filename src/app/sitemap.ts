@@ -32,7 +32,7 @@ async function getPublishedPosts(): Promise<MetadataRoute.Sitemap> {
 }
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const routes = ["","/about-us","/apply-to-risk-free-marketing","/blog","/contact-us","/privacy-policy","/risk-free-marketing","/service-provider-opt-in","/terms-of-service"];
+  const routes = ["","/about-us","/apply-to-risk-free-marketing","/blog","/book","/contact-us","/privacy-policy","/risk-free-marketing","/service-provider-opt-in","/terms-of-service"];
   const posts = await getPublishedPosts();
   return [
     ...routes.map((route) => ({

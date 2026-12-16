@@ -9,6 +9,7 @@ const navLinks = [
   { label: "ABOUT US", href: "/about-us" },
   { label: "RISK FREE MARKETING®", href: "/risk-free-marketing" },
   { label: "BLOG", href: "/blog" },
+  { label: "BOOK A CALL", href: "/book" },
   { label: "CONTACT US", href: "/contact-us" },
 ];
 
